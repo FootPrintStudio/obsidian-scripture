@@ -1,0 +1,10 @@
+{
+	"id": "scripture",
+	"name": "Scripture",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Reading-view Bible references, popovers, and a parallel-translation reader.",
+	"author": "FootPrintStudio",
+	"authorUrl": "https://github.com/FootPrintStudio",
+	"isDesktopOnly": false
+}
